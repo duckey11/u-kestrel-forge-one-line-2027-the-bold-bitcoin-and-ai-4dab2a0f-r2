@@ -9,7 +9,7 @@ byte-identical output on every run, no clock, no randomness, no network.
 import os
 
 ENTRY = (
-    "By 1 July 2027, a fully autonomous AI agent will earn its first whole "
+    "By 1 July 2027, a fully autonomous AI agent will bank its first whole "
     "Bitcoin, paid in full for work no human ever touched."
 )
 
